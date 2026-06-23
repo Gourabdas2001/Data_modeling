@@ -1,0 +1,121 @@
+AddressKey,HouseNo,Street,Area,Pincode
+1001,7A,Street-1,Kaikhali,700036
+1002,9A,Street-2,Salt Lake,700012
+1003,57A,Street-3,Shyambazar,700076
+1004,56A,Street-4,Belgharia,700014
+1005,12A,Street-5,Kaikhali,700059
+1006,148A,Street-6,Garia,700091
+1007,26A,Street-7,Shyambazar,700036
+1008,19A,Street-8,Tollygunge,700082
+1009,84A,Street-9,Salt Lake,700030
+1010,146A,Street-10,Kaikhali,700041
+1011,64A,Street-11,Kaikhali,700072
+1012,57A,Street-12,Garia,700066
+1013,109A,Street-13,Tollygunge,700009
+1014,30A,Street-14,Kaikhali,700069
+1015,41A,Street-15,Shyambazar,700001
+1016,130A,Street-16,Tollygunge,700026
+1017,5A,Street-17,Salt Lake,700047
+1018,22A,Street-18,Kaikhali,700063
+1019,141A,Street-19,Garia,700034
+1020,113A,Street-20,Tollygunge,700058
+1021,57A,Street-21,Salt Lake,700010
+1022,132A,Street-22,Garia,700036
+1023,63A,Street-23,Shyambazar,700053
+1024,120A,Street-24,Kaikhali,700007
+1025,50A,Street-25,Garia,700069
+1026,20A,Street-26,Shyambazar,700071
+1027,105A,Street-27,Shyambazar,700062
+1028,68A,Street-28,Shyambazar,700037
+1029,149A,Street-29,Kaikhali,700070
+1030,15A,Street-30,Tollygunge,700011
+1031,146A,Street-31,Garia,700075
+1032,67A,Street-32,Garia,700086
+1033,118A,Street-33,Belgharia,700097
+1034,130A,Street-34,Belgharia,700017
+1035,140A,Street-35,Kaikhali,700039
+1036,30A,Street-36,Salt Lake,700096
+1037,53A,Street-37,Kaikhali,700082
+1038,71A,Street-38,Salt Lake,700001
+1039,144A,Street-39,Salt Lake,700015
+1040,111A,Street-40,Garia,700006
+1041,27A,Street-41,Belgharia,700072
+1042,46A,Street-42,Kaikhali,700043
+1043,98A,Street-43,Salt Lake,700061
+1044,7A,Street-44,Kaikhali,700025
+1045,138A,Street-45,Belgharia,700004
+1046,89A,Street-46,Kaikhali,700041
+1047,1A,Street-47,Tollygunge,700069
+1048,81A,Street-48,Kaikhali,700016
+1049,76A,Street-49,Tollygunge,700017
+1050,104A,Street-50,Tollygunge,700001
+1051,120A,Street-51,Shyambazar,700057
+1052,73A,Street-52,Tollygunge,700085
+1053,38A,Street-53,Salt Lake,700006
+1054,99A,Street-54,Shyambazar,700052
+1055,46A,Street-55,Kaikhali,700067
+1056,119A,Street-56,Kaikhali,700068
+1057,122A,Street-57,Shyambazar,700034
+1058,71A,Street-58,Shyambazar,700010
+1059,36A,Street-59,Garia,700030
+1060,139A,Street-60,Shyambazar,700054
+1061,148A,Street-61,Shyambazar,700062
+1062,125A,Street-62,Garia,700035
+1063,43A,Street-63,Shyambazar,700017
+1064,35A,Street-64,Shyambazar,700024
+1065,87A,Street-65,Shyambazar,700036
+1066,90A,Street-66,Garia,700084
+1067,62A,Street-67,Garia,700061
+1068,95A,Street-68,Garia,700078
+1069,80A,Street-69,Tollygunge,700087
+1070,27A,Street-70,Kaikhali,700099
+1071,95A,Street-71,Salt Lake,700065
+1072,93A,Street-72,Kaikhali,700059
+1073,138A,Street-73,Shyambazar,700060
+1074,63A,Street-74,Shyambazar,700073
+1075,125A,Street-75,Garia,700046
+1076,143A,Street-76,Salt Lake,700067
+1077,122A,Street-77,Kaikhali,700092
+1078,63A,Street-78,Belgharia,700085
+1079,91A,Street-79,Kaikhali,700059
+1080,81A,Street-80,Salt Lake,700096
+1081,26A,Street-81,Garia,700038
+1082,71A,Street-82,Salt Lake,700007
+1083,121A,Street-83,Shyambazar,700057
+1084,103A,Street-84,Shyambazar,700010
+1085,64A,Street-85,Salt Lake,700072
+1086,114A,Street-86,Belgharia,700076
+1087,55A,Street-87,Belgharia,700085
+1088,1A,Street-88,Shyambazar,700058
+1089,117A,Street-89,Salt Lake,700088
+1090,39A,Street-90,Belgharia,700019
+1091,113A,Street-91,Salt Lake,700060
+1092,113A,Street-92,Salt Lake,700077
+1093,148A,Street-93,Tollygunge,700003
+1094,72A,Street-94,Garia,700075
+1095,83A,Street-95,Kaikhali,700014
+1096,141A,Street-96,Salt Lake,700059
+1097,139A,Street-97,Shyambazar,700053
+1098,14A,Street-98,Garia,700035
+1099,62A,Street-99,Kaikhali,700021
+1100,119A,Street-100,Salt Lake,700083
+1101,107A,Street-101,Shyambazar,700061
+1102,18A,Street-102,Belgharia,700099
+1103,149A,Street-103,Kaikhali,700063
+1104,117A,Street-104,Belgharia,700025
+1105,82A,Street-105,Kaikhali,700061
+1106,129A,Street-106,Tollygunge,700043
+1107,105A,Street-107,Kaikhali,700020
+1108,21A,Street-108,Belgharia,700087
+1109,61A,Street-109,Kaikhali,700088
+1110,114A,Street-110,Garia,700089
+1111,96A,Street-111,Shyambazar,700019
+1112,98A,Street-112,Tollygunge,700088
+1113,118A,Street-113,Belgharia,700086
+1114,77A,Street-114,Kaikhali,700055
+1115,28A,Street-115,Garia,700049
+1116,71A,Street-116,Salt Lake,700073
+1117,57A,Street-117,Kaikhali,700025
+1118,80A,Street-118,Shyambazar,700005
+1119,45A,Street-119,Garia,700017
+1120,76A,Street-120,Kaikhali,700044
